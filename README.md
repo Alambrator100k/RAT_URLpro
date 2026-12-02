@@ -1,3 +1,7 @@
+> ⚠️ **محاكاة وهمية لغرض تعليمي وتوعوي فقط.** هذا المشروع عرض شكلي (Demo) بدون أي قدرات حقيقية، وغير مخصص للاستخدام على أي شخص.
+>
+> ⚠️ **Fake educational simulation / awareness demo only.** It has no real capability and is not meant to be used on anyone.
+
 # واجهة تجريبية (للتعلم والتوعية)
 
 واجهة ويب تجريبية بتصميم داكن، مرفوعة لأغراض التعلم والتصميم فقط.
